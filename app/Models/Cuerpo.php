@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Cuerpo extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'codigo',
+        'denominacion'
+    ];
+
+    public function soldados()
+    {
+        return $this->hasMany(Soldado::class);
+    }
+}
